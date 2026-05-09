@@ -4,7 +4,7 @@
 - This project was built to turn an unused Set Top Box (STB) into self hosted home server.
 ## Problem Statement
 - Google Drive free 15GB storage is now too small because family photo sizes keep getting bigger over time.
-- i wanted to avoid additional cost for cloud subscription.
+- I wanted to avoid additional cost for cloud subscription.
 - I wanted to build a proper portfolio project based on a real world case, nut just a dummy project.
 ## Goals
 - Built a self hosted storage server that securely accessed remotely
